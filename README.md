@@ -66,7 +66,7 @@ My goal is to become a skilled Data Analyst / Data Scientist by working on real-
 📫 Let's Connect
 
 📧 Email:udnizam45@gmail.com
-🔗 LinkedIn: linkedin.com/in/nizamuddin-626864326
+🔗 LinkedIn:https://linkedin.com/in/nizamuddin-626864326
 ---
 
 ⭐ Feel free to explore my repositories and follow my learning journey!

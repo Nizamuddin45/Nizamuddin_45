@@ -1,6 +1,6 @@
 👋 Hi, I'm Nizamuddin
 
-🎓 B.Tech CSE Student | 
+🎓 B.Tech CSE Student | Data Analyst | SQL Python • Power BI • Excel & EDA | Aspiring Data Scientist
 
 I'm a Computer Science student interested in Data Analytics, Machine Learning, and Data Science.
 
@@ -66,9 +66,7 @@ My goal is to become a skilled Data Analyst / Data Scientist by working on real-
 📫 Let's Connect
 
 📧 Email:udnizam45@gmail.com
-🔗 LinkedIn:linkedin.com/in/nizamuddin-626864326
-💻 GitHub: 
-
+🔗 LinkedIn: linkedin.com/in/nizamuddin-626864326
 ---
 
 ⭐ Feel free to explore my repositories and follow my learning journey!
